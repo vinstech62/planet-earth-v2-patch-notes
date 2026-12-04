@@ -19,13 +19,13 @@ calls.
 ## How to run it
 
 ```sh
-node main.js
+node main.ts
 ```
 
 With explicit directories, as the grader does:
 
 ```sh
-MAKEFUN_INPUT_DIR=/path/to/input MAKEFUN_OUTPUT_DIR=/path/to/output node main.js
+MAKEFUN_INPUT_DIR=/path/to/input MAKEFUN_OUTPUT_DIR=/path/to/output node main.ts
 ```
 
 This writes a single line (plus trailing newline, 96 characters total) to
